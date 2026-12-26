@@ -1,0 +1,17 @@
+.menuLineAfter {
+  position: relative;
+}
+.menuLineAfter::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  transform: translateY(5px);
+  content: "";
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(90deg, #222 0%, rgba(240, 240, 240, 0.1) 100%);
+}
+
+.menuItemSelected > a {
+  color: var(--primary-color);
+}

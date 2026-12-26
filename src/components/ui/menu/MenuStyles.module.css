@@ -1,0 +1,40 @@
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 100%;
+  height: 100%;
+  padding: 22px;
+}
+@media (max-width: 1024px) {
+  .menu {
+    flex-direction: row;
+    justify-content: center;
+    height: 80px;
+  }
+}
+.menuItem {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+}
+.menuItem:hover > a {
+  color: var(--primary-color);
+  transition: 0.2s;
+}
+.menuItem a {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: white;
+  justify-content: center;
+  align-items: center;
+}
+.menuItem a svg {
+  width: 19px;
+  height: 19px;
+}

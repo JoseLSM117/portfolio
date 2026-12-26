@@ -1,0 +1,28 @@
+.line,
+.circle {
+  position: relative;
+}
+.circle::before {
+  content: "";
+  position: absolute;
+  top: 25px;
+  left: -10px;
+  width: 8px;
+  height: 8px;
+  background-color: rgba(220, 220, 220, 0.4);
+  border-radius: 100%;
+}
+
+.active::before {
+  background-color: var(--primary-color);
+}
+
+.line::before {
+  content: "";
+  position: absolute;
+  top: 30px;
+  left: -6px;
+  height: 100%;
+  width: 1px;
+  background: linear-gradient(180deg, rgba(230, 230, 230, 0.1) 0%, #222 100%);
+}

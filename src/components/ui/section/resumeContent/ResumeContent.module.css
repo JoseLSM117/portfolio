@@ -1,0 +1,39 @@
+.header {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.header::after {
+  content: "";
+  position: absolute;
+  bottom: -12px;
+  left: 0;
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(90deg, rgba(220, 220, 220, 0.1) 0%, #222 75%);
+}
+
+.section {
+  position: relative;
+  width: calc(100% - 40px);
+}
+.section::after {
+  content: "";
+  position: absolute;
+  top: -14px;
+  right: 0;
+  height: 100%;
+  width: 1px;
+  background: linear-gradient(90deg, rgba(230, 230, 230, 0.1) 0%, #222 75%);
+}
+@media (max-width: 1024px) {
+  .section::after {
+    content: none;
+    position: initial;
+    background: none;
+  }
+  .header {
+    justify-content: center;
+  }
+}

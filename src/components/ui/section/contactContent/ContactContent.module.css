@@ -1,0 +1,22 @@
+.container {
+  padding: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.map {
+  border-radius: 10px;
+  scale: 1;
+  transition: all 0.4s;
+  filter: invert(90%) hue-rotate(180deg);
+}
+.map:hover {
+  scale: 1.1;
+}
+
+.mapContainer {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+  margin: 15px 0;
+}

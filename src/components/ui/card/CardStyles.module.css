@@ -1,0 +1,175 @@
+.container {
+  max-height: 674px;
+  background-color: #222222;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+@media (max-width: 1024px) {
+  .container {
+    overflow: clip;
+    max-height: fit-content;
+  }
+  .image {
+    height: 350px;
+  }
+}
+.image {
+  width: 100%;
+  overflow: hidden;
+}
+.imgborder {
+  transform: translate(-40px, -40px);
+  background-color: #222222;
+  border-radius: 100%;
+  width: 120%;
+  height: 150px;
+  position: absolute;
+}
+@media (max-width: 1024px) {
+  .imgborder {
+    transform: translate(-70px, -40px);
+  }
+}
+@media (max-width: 650px) {
+  .imgborder {
+    transform: translate(-40px, -40px);
+  }
+}
+.profilePicture {
+  width: 100%;
+  height: 50px;
+  display: grid;
+  place-items: center;
+}
+
+.profilePictureImage {
+  width: 150px;
+  height: 100%;
+  border-radius: 50%;
+  z-index: 1;
+  box-shadow: -10px 10px 0 0
+    color-mix(in srgb, var(--primary-color) 30%, transparent);
+  transform: translateY(-75%);
+}
+.profileContent {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+}
+.profileTitle {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 34px;
+  font-weight: 500;
+}
+.profileDescription {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  margin-top: 4px;
+  font-weight: 400;
+}
+.profileDescriptionContainer {
+  display: grid;
+  place-items: center;
+}
+.profileDescriptionTyping {
+  display: inline-block;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  margin-top: 4px;
+  font-weight: 400;
+  white-space: nowrap;
+  overflow: hidden;
+  border-right: 2px solid rgba(255, 255, 255, 0.85);
+  animation:
+    typing 10s steps(19) infinite,
+    blink 0.5s step-end infinite alternate;
+}
+
+.profileDescriptionTyping::before {
+  content: "Front End Developer";
+  animation: changeText 10s infinite;
+}
+
+.socialIcons {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  justify-content: center;
+}
+
+.socialIconLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  color: rgba(255, 255, 255, 0.85);
+  transition: all 0.3s ease;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.socialIconLink:hover {
+  color: var(--primary-color);
+  transform: scale(1.2);
+}
+
+.cardFooter {
+  width: 100%;
+  bottom: 0;
+}
+
+/* Controla cuándo se escribe, se pausa y se borra (2 veces por ciclo) */
+@keyframes typing {
+  /* --- PRIMER TEXTO --- */
+  0% {
+    width: 0;
+  }
+  15% {
+    width: 100%;
+  } /* Termina de escribir */
+  35% {
+    width: 100%;
+  } /* Pausa para leer */
+  48% {
+    width: 0;
+  } /* Termina de borrar */
+  50% {
+    width: 0;
+  } /* Pausa vacío antes del cambio */
+
+  /* --- SEGUNDO TEXTO --- */
+  65% {
+    width: 100%;
+  } /* Termina de escribir */
+  85% {
+    width: 100%;
+  } /* Pausa para leer */
+  98% {
+    width: 0;
+  } /* Termina de borrar */
+  100% {
+    width: 0;
+  }
+}
+
+/* Cambia la palabra justo en el 50%, cuando width es 0 */
+@keyframes changeText {
+  0%,
+  49.9% {
+    content: "Front End Developer";
+  }
+  50%,
+  100% {
+    content: "Back End Developer";
+  }
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}

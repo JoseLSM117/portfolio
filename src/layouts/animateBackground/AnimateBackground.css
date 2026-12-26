@@ -1,0 +1,67 @@
+.animated-background {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: #171717;
+}
+
+.animated-background__track {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  overflow: visible;
+
+  background: rgba(191, 145, 65, var(--track-opacity));
+}
+
+.animated-background__light {
+  position: absolute;
+  left: 0;
+  display: block;
+  width: 100%;
+
+  background: #f7b936;
+
+  box-shadow:
+    0 0 3px rgba(255, 190, 50, 0.5),
+    0 0 7px rgba(255, 190, 50, 0.18);
+
+  will-change: transform;
+}
+
+.animated-background__light--down {
+  animation: light-down linear infinite;
+}
+
+.animated-background__light--up {
+  animation: light-up linear infinite;
+}
+
+@keyframes light-down {
+  from {
+    transform: translateY(-65px);
+  }
+
+  to {
+    transform: translateY(105vh);
+  }
+}
+
+@keyframes light-up {
+  from {
+    transform: translateY(105vh);
+  }
+
+  to {
+    transform: translateY(-65px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated-background__light {
+    animation: none;
+    display: none;
+  }
+}
