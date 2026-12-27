@@ -29,11 +29,11 @@ export const Sidebar = () => {
           <p className="text-[12px]">RESUME</p>
         </Menu.item>
         <Menu.item
-          href="#works"
-          className={`${!isMobile ? SidebarStyles.menuLineAfter : ""} ${currentPath == "#works" ? SidebarStyles.menuItemSelected : ""}`}
+          href="#projects"
+          className={`${!isMobile ? SidebarStyles.menuLineAfter : ""} ${currentPath == "#projects" ? SidebarStyles.menuItemSelected : ""}`}
         >
           <PortfolioIcon />
-          <p className="text-[12px]">WORKS</p>
+          <p className="text-[12px]">PROJECTS</p>
         </Menu.item>
         <Menu.item
           href="#contact"

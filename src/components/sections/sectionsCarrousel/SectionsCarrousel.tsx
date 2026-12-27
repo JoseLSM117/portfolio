@@ -16,7 +16,7 @@ export const SectionsCarrousel = () => {
             className={`h-full
           ${currentPath == "#about" || currentPath == "/" || currentPath == "" ? "transform-[translateY(0)] duration-1000" : ""}
           ${currentPath == "#resume" ? "transform-[translateY(0)] duration-1000" : ""}
-          ${currentPath == "#works" ? "transform-[translateY(0)] duration-1000" : ""}
+          ${currentPath == "#projects" ? "transform-[translateY(0)] duration-1000" : ""}
           ${currentPath == "#contact" ? "transform-[translateY(0)] duration-1000" : ""}
           `}
           >
@@ -29,7 +29,7 @@ export const SectionsCarrousel = () => {
               className={`${CarrouselStyles.sections} ${CarrouselStyles.sectionResume}`}
             />
             <Works
-              id="works"
+              id="projects"
               className={`${CarrouselStyles.sections} ${CarrouselStyles.sectionWorks}`}
             />
             <Contact
@@ -44,7 +44,7 @@ export const SectionsCarrousel = () => {
             className={`h-full
           ${currentPath == "#about" || currentPath == "/" || currentPath == "" ? "transform-[translateY(0)] duration-1000" : ""}
           ${currentPath == "#resume" ? "transform-[translateY(-100%)] duration-1000" : ""}
-          ${currentPath == "#works" ? "transform-[translateY(-200%)] duration-1000" : ""}
+          ${currentPath == "#projects" ? "transform-[translateY(-200%)] duration-1000" : ""}
           ${currentPath == "#contact" ? "transform-[translateY(-300%)] duration-1000" : ""}
           `}
           >
@@ -55,7 +55,7 @@ export const SectionsCarrousel = () => {
               className={`${CarrouselStyles.sections} ${CarrouselStyles.sectionResume} ${currentPath == "#resume" ? CarrouselStyles.show : CarrouselStyles.hidden}`}
             />
             <Works
-              className={`${CarrouselStyles.sections} ${CarrouselStyles.sectionWorks} ${currentPath == "#works" ? CarrouselStyles.show : CarrouselStyles.hidden}`}
+              className={`${CarrouselStyles.sections} ${CarrouselStyles.sectionWorks} ${currentPath == "#projects" ? CarrouselStyles.show : CarrouselStyles.hidden}`}
             />
             <Contact
               className={`${CarrouselStyles.sections} ${CarrouselStyles.sectionContact} ${currentPath == "#contact" ? CarrouselStyles.show : CarrouselStyles.hidden}`}

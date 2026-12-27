@@ -14,7 +14,7 @@ export const Works = ({
   return (
     <SectionContainer id={id} className={`${className} overflow-scroll!`}>
       <SectionHeader>
-        <SectionHeader.title title="Works" />
+        <SectionHeader.title title="Projects" />
       </SectionHeader>
       <SectionContent className="py-4">
         <ProjectContainer>

@@ -3,16 +3,22 @@ import { DownloadCloudIcon } from "../../../assets/icons/DownloadCloudIcon";
 import { GithubIcon } from "../../../assets/icons/GithubIcon";
 import { LinkdnIcon } from "../../../assets/icons/LinkdnIcon";
 import { WhatsappIcon } from "../../../assets/icons/WhatsappIcon";
+import { useMediaQuery } from "../../../hooks/useMediaQuery";
 import { Button } from "../../ui/button/Button";
 import { Card } from "../../ui/card/Card";
+import ProfileStyles from "./ProfileCard.module.css";
 export const ProfileCard = () => {
+  const isMobile = useMediaQuery("(max-width: 1024px)");
   return (
-    <Card className={`relative flex-2 custom-shadow flex-col h-full`}>
-      <ProfileCardHeader />
-      <ProfileCardContent className="pb-10" />
-      <ProfileCardSocialIcons className="transform-[translateY(-20px)] pb-10 lg:pb-20" />
-      <ProfileCardFooter />
-    </Card>
+    <div className="relative flex-2 h-full w-full max-h-168.5">
+      <Card className={`relative flex-2 custom-shadow flex-col h-full`}>
+        <ProfileCardHeader />
+        <ProfileCardContent className="pb-10" />
+        <ProfileCardSocialIcons className="transform-[translateY(-20px)] pb-10 lg:pb-20" />
+        <ProfileCardFooter />
+      </Card>
+      {!isMobile && <div className={ProfileStyles.overlay}></div>}
+    </div>
   );
 };
 
