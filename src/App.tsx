@@ -12,7 +12,7 @@ function App() {
       <AnimatedBackground count={42} />
       <ProjectContextProvider>
         <CursorFollower />
-        <main className="w-full h-full">
+        <main className="w-full h-full ">
           <div className="w-[95%] 2xl:w-[70%] m-auto h-full flex flex-col lg:flex-row lg:items-center lg:justify-center z-index-100 px-4 md:p-10">
             <Sidebar />
             <ProfileCard />

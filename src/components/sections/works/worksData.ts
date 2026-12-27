@@ -8,7 +8,7 @@ export const projectsData: ProjectData[] = [
     type: "Personal Project",
     status: "development",
     description:
-      "A barber appointment and business management platform built using a layered architecture** to ensure maintainability, scalability, and separation of concerns. It centralizes branch, service, staff, availability, and reservation management while providing BI dashboards with interactive charts and KPIs that help business owners monitor performance, identify improvement opportunities, and make data-driven decisions.",
+      "A barber appointment and business management platform built using a layered architecture to ensure maintainability, scalability, and separation of concerns. It centralizes branch, service, staff, availability, and reservation management while providing BI dashboards with interactive charts and KPIs that help business owners monitor performance, identify improvement opportunities, and make data-driven decisions.",
     thumbnail: "/projects/appointix_1.png",
     technologies: [
       "React",
